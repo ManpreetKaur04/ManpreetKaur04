@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="434" height="232" viewBox="0 0 434 232" role="img" aria-labelledby="title desc"><title id="title">AI Legal Compliance Auditor</title><desc id="desc">AI Legal Compliance Auditor: Scans real-estate sales agreements for missing clauses, signatures and tax disclosures. A rule engine decides; Claude can escalate a finding but never clear one. Built with Python, LlamaIndex, Claude API, Pydantic. Repository ManpreetKaur04/ai-legal-compliance-auditor.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#f1eee6"/></linearGradient><radialGradient id="glow0"><stop offset="0" stop-color="#17695f" stop-opacity=".30"/><stop offset="1" stop-color="#17695f" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect width="434" height="232" rx="14"/></clipPath></defs><style>.sans{font-family:'Inter', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.stick{stroke:#3b3a36;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.stick .head{fill:#3b3a36;stroke:none}
+.limb{transform-box:fill-box;transform-origin:50% 0}
+.limb-h{transform-box:fill-box;transform-origin:0 50%}
+.face{transform-origin:0 0}
+.leg-a,.arm-b{transform:rotate(18deg)}
+.leg-b,.arm-a{transform:rotate(-18deg)}
+.wave .arm-a{transform:rotate(165deg)}
+.run .leg-a,.run .arm-b{animation:run .42s ease-in-out infinite alternate}
+.run .leg-b,.run .arm-a{animation:run .42s ease-in-out infinite alternate-reverse}
+.run .bob{animation:bob .21s ease-in-out infinite alternate}
+.walk .leg-a,.walk .arm-b{animation:walk .55s ease-in-out infinite alternate}
+.walk .leg-b,.walk .arm-a{animation:walk .55s ease-in-out infinite alternate-reverse}
+.wave .arm-a{animation:wave .5s ease-in-out infinite alternate}
+.sit .shin-a{animation:kick 1.3s ease-in-out infinite alternate}
+.sit .shin-b{animation:kick 1.3s ease-in-out infinite alternate-reverse}
+.type .fore-a{animation:tap .24s ease-in-out infinite alternate}
+.type .fore-b{animation:tap .24s ease-in-out infinite alternate-reverse}
+@keyframes run{from{transform:rotate(-40deg)}to{transform:rotate(40deg)}}
+@keyframes walk{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+@keyframes bob{to{transform:translateY(-2.5px)}}
+@keyframes wave{from{transform:rotate(145deg)}to{transform:rotate(205deg)}}
+@keyframes kick{from{transform:rotate(-6deg)}to{transform:rotate(30deg)}}
+@keyframes tap{from{transform:rotate(-8deg)}to{transform:rotate(12deg)}}
+.pace-0{animation:pace-0 8.6s linear -0.0s infinite}.face-0{animation:face-0 8.6s steps(1,end) -0.0s infinite}@keyframes pace-0{50%{transform:translateX(166.7px)}}@keyframes face-0{0%{transform:scaleX(1)}50%,100%{transform:scaleX(-1)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><g clip-path="url(#frame)"><rect width="434" height="232" fill="url(#bg)"/><ellipse cx="394" cy="-10" rx="180" ry="110" fill="url(#glow0)"/></g><rect x=".5" y=".5" width="433" height="231" rx="13.5" fill="none" stroke="#dcd6c8"/><text class="sans" x="24.0" y="48.0" font-size="20.0" fill="#1d1b16" font-weight="700">AI Legal Compliance Auditor</text><text class="sans desc" x="24.0" y="78.0" font-size="13.5" fill="#57524a">Scans real-estate sales agreements for missing</text><text class="sans desc" x="24.0" y="98.0" font-size="13.5" fill="#57524a">clauses, signatures and tax disclosures. A rule</text><text class="sans desc" x="24.0" y="118.0" font-size="13.5" fill="#57524a">engine decides; Claude can escalate a finding but</text><text class="sans desc" x="24.0" y="138.0" font-size="13.5" fill="#57524a">never clear one.</text><line x1="24" y1="190.5" x2="410" y2="190.5" stroke="#dcd6c8" stroke-dasharray="2 5"/><g transform="translate(266.0 190.0) scale(0.72)"><g class="pace-0"><g class="face face-0"><g class="stick walk"><circle class="head" cx="0" cy="-38" r="5.5"/><line x1="0" y1="-32" x2="0" y2="-15"/><g class="limb arm-a"><line x1="0" y1="-29" x2="0" y2="-16"/></g><g class="limb arm-b"><line x1="0" y1="-29" x2="0" y2="-16"/></g><g class="limb leg-a"><line x1="0" y1="-15" x2="0" y2="0"/></g><g class="limb leg-b"><line x1="0" y1="-15" x2="0" y2="0"/></g></g></g></g></g><circle cx="30" cy="212" r="5" fill="#3776AB"/><text class="sans" x="42.0" y="217.0" font-size="12.5" fill="#57524a">Python · LlamaIndex · Claude API</text><text class="mono" x="410.0" y="217.0" font-size="12.5" fill="#b5381a" font-weight="700" text-anchor="end">open repo →</text></svg>

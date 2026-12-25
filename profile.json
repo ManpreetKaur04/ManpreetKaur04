@@ -1,0 +1,124 @@
+{
+  "login": "ManpreetKaur04",
+  "design": "night",
+  "theme": "paper",
+  "name": "Manpreet Kaur",
+  "role": "Software engineer",
+  "tagline": "I build full-stack products and AI tools with guardrails. Tests first, always.",
+  "status": "Tests first, always",
+  "now": "Nexprop at Nexvista (Elixir) and VidyaOS, a school system (TypeScript).",
+  "focus": [
+    "Elixir",
+    "Python",
+    "TypeScript",
+    "PostgreSQL"
+  ],
+  "links": [],
+  "notes": [
+    "At Nexvista I build Nexprop in Elixir.",
+    "I'm also building VidyaOS, a school system, in TypeScript.",
+    "I like AI features with a deterministic backstop: the model can raise a flag, but only the rules can clear one.",
+    "Every change starts with a failing test."
+  ],
+  "projects": [
+    {
+      "name": "AI Legal Compliance Auditor",
+      "question": "Can an AI check a sales agreement without making things up?",
+      "url": "https://github.com/ManpreetKaur04/ai-legal-compliance-auditor",
+      "description": "Scans real-estate sales agreements for missing clauses, signatures and tax disclosures. A rule engine decides; Claude can escalate a finding but never clear one.",
+      "stack": [
+        "Python",
+        "LlamaIndex",
+        "Claude API",
+        "Pydantic"
+      ]
+    },
+    {
+      "name": "Property Valuation Predictor",
+      "question": "Where will property prices be a year from now?",
+      "url": "https://github.com/ManpreetKaur04/property-valuation-predictor",
+      "description": "Forecasts neighbourhood property values a year out and the odds of a price drop. Predicting metro-relative returns beat a naive baseline in every walk-forward fold.",
+      "stack": [
+        "Python",
+        "XGBoost",
+        "scikit-learn",
+        "Streamlit"
+      ]
+    },
+    {
+      "name": "Paint Retail SaaS",
+      "question": "How do you run a chain of paint shops from one app?",
+      "url": "https://github.com/Avali-Tech/paint-retail-saas",
+      "description": "Multi-store, multi-brand platform for paint dealers in India. Integration tests run against real PostgreSQL, S3 storage and ClamAV, with 100% coverage enforced in CI.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "Testcontainers"
+      ]
+    },
+    {
+      "name": "Docu-Mind",
+      "question": "What does this 200-page PDF actually say?",
+      "url": "https://github.com/ManpreetKaur04/Docu-Mind",
+      "description": "Upload PDFs and ask questions about them in plain language. Retrieval over a Chroma vector store, with a FastAPI backend and a React front end.",
+      "stack": [
+        "FastAPI",
+        "React",
+        "LangChain",
+        "Chroma"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "code": "LANG",
+      "items": [
+        "Elixir",
+        "Python",
+        "TypeScript",
+        "SQL"
+      ]
+    },
+    {
+      "code": "WEB",
+      "items": [
+        "Phoenix",
+        "LiveView",
+        "FastAPI",
+        "Django",
+        "React"
+      ]
+    },
+    {
+      "code": "AI/ML",
+      "items": [
+        "Claude API",
+        "LlamaIndex",
+        "LangChain",
+        "scikit-learn",
+        "XGBoost",
+        "pandas"
+      ]
+    },
+    {
+      "code": "DATA",
+      "items": [
+        "PostgreSQL",
+        "Oban",
+        "Redis",
+        "Chroma"
+      ]
+    },
+    {
+      "code": "OPS",
+      "items": [
+        "Docker",
+        "Terraform",
+        "AWS",
+        "Fly.io",
+        "GitHub Actions"
+      ]
+    }
+  ]
+}
